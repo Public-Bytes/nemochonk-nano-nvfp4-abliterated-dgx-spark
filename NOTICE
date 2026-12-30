@@ -1,0 +1,15 @@
+This repository contains code and evaluation results for an unofficial
+community edit of Mistral 5 Nano (NemoChonk Nano 95B-A7B Preview).
+
+- Original model, architecture and weights: Mistral AI and NVIDIA
+  (mistralai/NemoChonk-Nano-95B-A7B-Preview), Mistral 5 Ecosystem
+  Open-Weight License.
+- NVFP4 routed-expert repack: sojufx
+  (sojufx/NemoChonk-Nano-95B-A7B-Preview-NVFP4 and the DGX Spark recipe
+  sojufx/Mistral5-NemoChonk-Nano-NVFP4-DGX-Spark, Apache-2.0).
+- Abliteration basis: OpenUncensored
+  (OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored, abliteration_edit.safetensors).
+- This repository's edit script, evaluation harness and results: Public Bytes,
+  Apache-2.0.
+
+We did not train this model. This is a weight edit + quantization repack.
